@@ -21,7 +21,7 @@ Behavioural cartography of games based on the learning dynamics they induce, ena
 Learning to initialise and dynamically control Nash equilibrium solvers under computational budgets.
 
 - [Paper](https://arxiv.org/abs/2611.38333)
-- Code: (https://github.com/Yaqi-Aurora/amortised-ne-control)
+- [Code](https://github.com/Yaqi-Aurora/amortised-ne-control)
 
 ### Multi-Agent Reinforcement Learning
 
@@ -31,6 +31,8 @@ Learning to initialise and dynamically control Nash equilibrium solvers under co
 
 Learning robust cooperative multi-agent policies through selective adversarial fault induction during training.
 
+- [Paper (ICML 2026)](https://proceedings.mlr.press/v306/mguni26a.html)
+- [arXiv](https://arxiv.org/abs/2508.08800)
 - [Code](https://github.com/Yaqi-Aurora/marta-fault-induction)
 
 ## Reproducibility
